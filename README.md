@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Sunil+K;Software+Developer;React+on+the+front%2C+Python+on+the+back;Building+RAG+pipelines...;Teaching+agents+to+say+%22I+don't+know%22..." alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Sunil+K;Software+Developer;React+on+the+front%2C+Python+on+the+back;Building+RAG+pipelines...;Teaching+agents+to+say+%22I+don't+know%22..." alt="Typing intro" />
 </p>
 
 <p align="center">
