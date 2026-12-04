@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1045" height="540" viewBox="0 0 1045 540" font-family="ConsolasFallback, Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="16px">
+<style>.art { fill: #24292f; } .text { fill: #24292f; } .dim { fill: #6e7781; } .prompt { fill: #1a7f37; } .string { fill: #0a3069; } .id { fill: #953800; } .score { fill: #8250df; } .ok { fill: #1a7f37; } text, tspan { white-space: pre; }</style>
+<rect width="1045" height="540" rx="15" fill="#f6f8fa"/>
+<text x="20" y="35" class="art" xml:space="preserve">                :#%*#%##%##**-.</text>
+<text x="20" y="55" class="art" xml:space="preserve">           *@@@@@@@%%@@@@@@@@@@@@=</text>
+<text x="20" y="75" class="art" xml:space="preserve">         -@@@@%#%#+###**=*%@%@@@@@@@.</text>
+<text x="20" y="95" class="art" xml:space="preserve">       .%@@##%#%%#*****%#%%%**###@@@@*</text>
+<text x="20" y="115" class="art" xml:space="preserve">      *@@##%##%@@@@@@@@@@@%*%@@@@%##@@@.</text>
+<text x="20" y="135" class="art" xml:space="preserve">     :@@@@@@@@@@@@@@@@@@@@@@%##@@@@@@@@@*</text>
+<text x="20" y="155" class="art" xml:space="preserve">     #@@@@@@@@@@%%%%%%#*##@@@@@@@@@@@@@@@+</text>
+<text x="20" y="175" class="art" xml:space="preserve">     =@@@@@#*+*+=-:-::-:..::=##%@@@@@@@@@@@</text>
+<text x="20" y="195" class="art" xml:space="preserve">      @@@@*++**+++===::--:==:::*%@@@@@@@@@#</text>
+<text x="20" y="215" class="art" xml:space="preserve">       = :=+=***#***=:-=**#**=--=+=#@@@@@+</text>
+<text x="20" y="235" class="art" xml:space="preserve">       :.=*#%#@@@@%:.  *@@@@@@%*-   =@@@@</text>
+<text x="20" y="255" class="art" xml:space="preserve">       -+=+*%#%@%@*:  .*@@%@@%@@*:+-:=@%</text>
+<text x="20" y="275" class="art" xml:space="preserve">      @##-::-=--::.     ::=+**=+-=+#@*%+</text>
+<text x="20" y="295" class="art" xml:space="preserve">      @@%+:.    :.      ..   .:::.:*#**@@</text>
+<text x="20" y="315" class="art" xml:space="preserve">      -+***+::=-:-#+:*#--:--=. ---+%#@#@@</text>
+<text x="20" y="335" class="art" xml:space="preserve">      .-@#*++++:-%@@%@@@=:--+*-=++@@%@@%</text>
+<text x="20" y="355" class="art" xml:space="preserve">       :=%##+%@%%@%@@@@@+*%*=++**#@@@@*</text>
+<text x="20" y="375" class="art" xml:space="preserve">         *@#*#%##*++++--=#@@****#%  :</text>
+<text x="20" y="395" class="art" xml:space="preserve">          @#**+-:-+#%#*=   +**##@-</text>
+<text x="20" y="415" class="art" xml:space="preserve">          =@@%%#+=+**-.  ::+##%@#</text>
+<text x="20" y="435" class="art" xml:space="preserve">           .#@@@@#+*=:.-+*#@%%@@-</text>
+<text x="20" y="455" class="art" xml:space="preserve">             +@%@@%%@@@@@@@%#*+*=</text>
+<text x="20" y="475" class="art" xml:space="preserve">             :#******#####*+++*#*+-</text>
+<text x="20" y="495" class="art" xml:space="preserve">              %**+++*****+++****=@@:</text>
+<text x="20" y="515" class="art" xml:space="preserve">              #*++=+++*+++++++*+:## .</text>
+<text x="464.9" y="55" xml:space="preserve"><tspan class="prompt">rag&gt; </tspan><tspan class="text">query(</tspan><tspan class="string">"who is sunil?"</tspan><tspan class="text">)</tspan></text>
+<text x="464.9" y="95" xml:space="preserve"><tspan class="dim">  embed → hybrid search → rerank → sufficiency </tspan><tspan class="ok">✓</tspan></text>
+<text x="464.9" y="135" xml:space="preserve"><tspan class="dim">  retrieved 6 chunks</tspan></text>
+<text x="464.9" y="155" xml:space="preserve"><tspan class="text">  </tspan><tspan class="id">[about-01] </tspan><tspan class="score">0.94  </tspan><tspan class="text">software developer, React + Python</tspan></text>
+<text x="464.9" y="175" xml:space="preserve"><tspan class="text">  </tspan><tspan class="id">[stack-01] </tspan><tspan class="score">0.91  </tspan><tspan class="text">frontend: React, JavaScript, HTML, CSS</tspan></text>
+<text x="464.9" y="195" xml:space="preserve"><tspan class="text">  </tspan><tspan class="id">[stack-02] </tspan><tspan class="score">0.89  </tspan><tspan class="text">backend: Python, FastAPI, GraphQL, SQL</tspan></text>
+<text x="464.9" y="215" xml:space="preserve"><tspan class="text">  </tspan><tspan class="id">[stack-03] </tspan><tspan class="score">0.87  </tspan><tspan class="text">ai: RAG, AI agents, Qdrant, LangChain</tspan></text>
+<text x="464.9" y="235" xml:space="preserve"><tspan class="text">  </tspan><tspan class="id">[now-01]   </tspan><tspan class="score">0.85  </tspan><tspan class="text">building AI agents</tspan></text>
+<text x="464.9" y="255" xml:space="preserve"><tspan class="text">  </tspan><tspan class="id">[now-02]   </tspan><tspan class="score">0.83  </tspan><tspan class="text">learning LLM evals and system design</tspan></text>
+<text x="464.9" y="295" xml:space="preserve"><tspan class="prompt">rag&gt; </tspan><tspan class="text">answer</tspan></text>
+<text x="464.9" y="315" xml:space="preserve"><tspan class="text">  </tspan><tspan class="text">Sunil is a software developer who builds web apps end to</tspan></text>
+<text x="464.9" y="335" xml:space="preserve"><tspan class="text">  </tspan><tspan class="text">end </tspan><tspan class="id">[about-01]</tspan><tspan class="text">. Lately he's adding AI to the mix: RAG</tspan></text>
+<text x="464.9" y="355" xml:space="preserve"><tspan class="text">  </tspan><tspan class="text">systems and AI agents </tspan><tspan class="id">[stack-03]</tspan><tspan class="id">[now-01]</tspan><tspan class="text">.</tspan></text>
+<text x="464.9" y="395" xml:space="preserve"><tspan class="dim">  citations 3/3 verified </tspan><tspan class="ok">✓</tspan><tspan class="dim"> · hallucinations 0</tspan></text>
+<text x="464.9" y="435" xml:space="preserve"><tspan class="prompt">rag&gt; </tspan><tspan class="text">contact</tspan></text>
+<text x="464.9" y="455" xml:space="preserve"><tspan class="dim">  email:   </tspan><tspan class="string">sunilseervik6@gmail.com</tspan></text>
+<text x="464.9" y="475" xml:space="preserve"><tspan class="dim">  youtube: </tspan><tspan class="string">techbiteswithsunil</tspan></text>
+<text x="464.9" y="495" xml:space="preserve"><tspan class="dim">  x:       </tspan><tspan class="string">@sunilseervik</tspan></text>
+</svg>
