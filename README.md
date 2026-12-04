@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sunilseervi6&label=Profile%20views&color=36bcf7&style=flat" alt="profile views" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/dark.svg" />
     <img src="./profile/light.svg" alt="Sunil K: software developer. Python, JavaScript, React, FastAPI, RAG and AI agents." />
@@ -40,6 +36,10 @@
 
 <p align="center">
   <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=sunilseervi6&theme=tokyonight&hide_border=true" alt="GitHub streak" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sunilseervi6&label=Profile%20views&color=36bcf7&style=flat" alt="profile views" />
 </p>
 
 ---
